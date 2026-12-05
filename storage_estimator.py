@@ -17,6 +17,7 @@ transfer_minutes = transfer_seconds / 60
 total_with_backups_mb = total_mb * (1 + backup_copies)
 total_with_backups_gb = total_with_backups_mb / 1024
 
+print("== Storage Estimator Results ==")
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
