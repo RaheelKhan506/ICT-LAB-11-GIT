@@ -11,6 +11,7 @@ total_mb = file_count * average_size_mb
 total_gb = total_mb / 1024            # 1 GB = 1024 MB
 
 total_megabits = total_mb * 8         # 1 byte = 8 bits, speed is in megabits
+# Ideal time assumes full upload speed; real transfers are slower due to overhead
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
 transfer_hours = transfer_minutes / 60
