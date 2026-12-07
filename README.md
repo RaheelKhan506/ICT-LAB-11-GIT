@@ -1,4 +1,4 @@
-# Storage Estimator
+# Storage Estimator - Main Version
 
 ## Purpose
 This Python program estimates how much storage a set of files needs and how long they take to upload. It calculates total size in MB and GB, ideal transfer time, and total storage when backup copies are included.
