@@ -1,20 +1,23 @@
-# Storage Estimator - Main Version
+# Storage Estimator
 
 ## Purpose
+
 This Python program estimates how much storage a set of files needs and how long they take to upload. It calculates total size in MB and GB, ideal transfer time, and total storage when backup copies are included.
 
 ## How to Run
+
 1. Make sure Python is installed.
 2. Open a terminal in the project folder.
 3. Run:
 
 ```
-python storage_estimator.py
+python storage\\\_estimator.py
 ```
 
 4. Enter the values when asked: your name, number of files, average file size (MB), upload speed (Mbps), and number of backup copies.
 
 ## Example Input
+
 ```
 Enter your name: Raheel
 Enter number of files: 100
@@ -24,6 +27,7 @@ Enter number of backup copies: 2
 ```
 
 ## Example Output
+
 ```
 Total storage (MB): 500.0
 Approx. total storage (GB): 0.48828125
@@ -34,4 +38,6 @@ Total storage with backups (GB): 1.46484375
 ```
 
 ## Author
+
 Raheel Khan, BESE-17A, SEECS, NUST
+
